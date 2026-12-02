@@ -2139,10 +2139,24 @@ section {
   position: fixed;
   inset: 0;
   z-index: 999;
-  display: grid;
+  display: none;
   place-items: center;
   background: var(--paper);
   transition: opacity 0.35s var(--ease), visibility 0.35s;
+}
+
+/* Only covers the page when scripting is on, and lifts itself after 2.5s even
+   if the script never finishes. Without JS the page is simply visible. */
+html.js .preload {
+  display: grid;
+  animation: preload-lift 0.35s var(--ease) 2.5s forwards;
+}
+
+@keyframes preload-lift {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
 }
 
 .preload.is-done {

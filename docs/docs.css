@@ -570,6 +570,10 @@ body {
 /* Below 720 the table cannot hold prose, so each row becomes a block with its
    own labels. Same markup, no duplicate content. */
 @media (max-width: 719px) {
+  .toc-sub a {
+    padding-block: 9px;
+  }
+
   .doc-table,
   .doc-table tbody,
   .doc-table tr,
