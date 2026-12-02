@@ -2030,6 +2030,32 @@ section {
   margin-top: var(--s-6);
 }
 
+/* A phone cannot scan its own screen, so the code only appears where a desktop
+   visitor is looking at it. */
+.try-qr {
+  display: none;
+  justify-items: center;
+  gap: 8px;
+  padding: 12px 12px 10px;
+  border-radius: 16px;
+  background: #fff;
+  width: max-content;
+}
+
+.try-qr-img {
+  display: block;
+  width: 152px;
+  height: 152px;
+}
+
+.try-qr-cap {
+  max-width: 152px;
+  font-size: 12px;
+  line-height: 1.25;
+  color: var(--ink);
+  text-align: center;
+}
+
 .try-fine {
   margin-top: var(--s-3);
   font-size: var(--fs-small);
@@ -2043,10 +2069,14 @@ section {
 
 @media (min-width: 900px) {
   .try-panel {
-    grid-template-columns: auto auto;
+    grid-template-columns: auto auto auto;
     justify-content: center;
-    gap: var(--s-9);
+    gap: var(--s-8);
     padding-block: var(--s-8);
+  }
+
+  .try-qr {
+    display: grid;
   }
 
   .try-mascot {
