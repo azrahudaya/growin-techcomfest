@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The system · how growin' was made</title>
+    <meta
+      name="description"
+      content="One typeface, one accent colour, six mascots and a phone frame with real proportions: the visual rules behind the thirty-eight screens."
+    />
+    <meta name="theme-color" content="#fff8f3" />
+    <link rel="canonical" href="https://growin-techcomfest.pages.dev/docs/system" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="growin'" />
+    <meta property="og:title" content="The system · how growin&#x27; was made" />
+    <meta property="og:description" content="One typeface, one accent colour, six mascots and a phone frame with real proportions: the visual rules behind the thirty-eight screens." />
+    <meta property="og:url" content="https://growin-techcomfest.pages.dev/docs/system" />
+    <meta property="og:image" content="https://growin-techcomfest.pages.dev/assets/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="The system · how growin&#x27; was made" />
+    <meta name="twitter:description" content="One typeface, one accent colour, six mascots and a phone frame with real proportions: the visual rules behind the thirty-eight screens." />
+    <meta name="twitter:image" content="https://growin-techcomfest.pages.dev/assets/og.png" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="../assets/fonts/SpaceGrotesk.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="docs.css" />
+  </head>
+  <body>
+    <a class="doc-skip" href="#doc-main">Skip to content</a>
+
+    <header class="doc-top">
+      <a class="doc-home" href="../"
+        ><img src="../assets/brand/logo-ink.svg" alt="growin'" width="86" height="20"
+      /></a>
+      <span class="doc-top-sep" aria-hidden="true">/</span>
+      <span class="doc-top-sep">Process notes</span>
+      <a class="doc-top-cta" href="../">Back to the page</a>
+    </header>
+
+    <div class="doc-shell">
+      <nav class="doc-rail" aria-label="Chapters">
+        <p>Chapters</p>
+        <ol>
+          <li><a href="./"><span class="n">00</span><span>Contents</span></a></li>
+          <li><a href="research"><span class="n">01</span><span>Research</span></a></li>
+          <li><a href="finding"><span class="n">02</span><span>The gap</span></a></li>
+          <li><a href="ladder"><span class="n">03</span><span>The ladder</span></a></li>
+          <li><a href="system" aria-current="page"><span class="n">04</span><span>The system</span></a></li>
+          <li><a href="screens"><span class="n">05</span><span>The screens</span></a></li>
+          <li><a href="build"><span class="n">06</span><span>The build</span></a></li>
+        </ol>
+      </nav>
+
+      <main class="doc-main" id="doc-main">
+        <span class="kicker">04 · The system</span>
+        <h1>Soft edges, hard rules.</h1>
+        <p class="doc-lead">
+          One typeface, one accent, six mascots, and a phone frame measured against the real
+          thing. Small set of rules, applied without exception.
+        </p>
+
+        <h2 id="sec-4-1"><span class="sec">4.1</span> One typeface</h2>
+        <p>
+          Space Grotesk, SIL Open Font License. It has the slightly odd geometry that keeps long
+          text from feeling clinical, and it holds up at 13px in a notification. Two weights do the
+          work: 500 for body and labels, 700 for headings and numbers. Nothing else.
+        </p>
+        <p>
+          Sizes come from five steps, not from whatever a screen needed that day. Tracking gets
+          tighter as the type grows, and stops entirely below 20px.
+        </p>
+
+        <h2 id="sec-4-2"><span class="sec">4.2</span> One accent</h2>
+        <p>
+          The page is paper. The app is a gradient. That split is the whole colour system: warm
+          peach to lilac appears only inside a phone screen, so a coloured surface means "this is
+          the product", and a flat one means "this is the page about it". The single accent is a
+          violet used for actions and nothing decorative.
+        </p>
+        <p>
+          There is no red for a bad day and no green for a good one. A traffic light on your own
+          wellbeing is the fastest way to make someone feel graded.
+        </p>
+
+        <h2 id="sec-4-3"><span class="sec">4.3</span> Six mascots instead of a colour code</h2>
+        <p>
+          State is carried by a character. Six bases: Seed, Pebble, Peak, Mochi, Dome and Spark.
+          Each one has a family of poses for the moments the app needs to describe, from a tired
+          slump to a small celebration. They are drawn as SVG, so they stay sharp at 24px in a
+          widget and at 400px in a hero.
+        </p>
+
+        <div class="fig-strip" aria-hidden="true">
+          <img src="../assets/mascots/static/dasar-seed.svg" alt="" width="120" height="120" loading="lazy" />
+          <img src="../assets/mascots/static/dasar-pebble.svg" alt="" width="120" height="120" loading="lazy" />
+          <img src="../assets/mascots/static/dasar-peak.svg" alt="" width="120" height="120" loading="lazy" />
+          <img src="../assets/mascots/static/dasar-mochi.svg" alt="" width="120" height="120" loading="lazy" />
+          <img src="../assets/mascots/static/dasar-dome.svg" alt="" width="120" height="120" loading="lazy" />
+          <img src="../assets/mascots/static/dasar-spark.svg" alt="" width="120" height="120" loading="lazy" />
+        </div>
+        <p class="doc-foot" style="margin-top: 0; margin-bottom: 32px">
+          Seed, Pebble, Peak, Mochi, Dome, Spark. Drawn by the team, one file per pose.
+        </p>
+
+        <h2 id="sec-4-4"><span class="sec">4.4</span> The frame</h2>
+        <p>
+          Screens are shown in a phone, not on a floating canvas, because a notification only makes
+          sense at the size it will be read. The bezel is 2.2% of the frame width and the screen
+          radius is 14%, which is what an iPhone 15 actually measures. The first version used 15.5%,
+          and every corner looked like a cartoon.
+        </p>
+        <p>
+          Inside the frame the rules are softer: 28px cards, 15px tiles, full pills, one shadow
+          direction. The site borrows the same numbers so the pages and the product do not feel
+          like two different projects.
+        </p>
+
+        <p class="note">
+          <strong>No icon library.</strong> Every mark in the product, including the tab bar and the
+          permission rows, is drawn by the team. Importing an icon set would have made the screens
+          look like every other wellbeing app by lunchtime.
+        </p>
+
+        <figure class="fig">
+          <img
+            src="../assets/brand/app-icon.svg"
+            width="1024"
+            height="1024"
+            style="width: 128px; border-radius: 30px; background: none"
+            loading="lazy"
+            alt="The growin' app icon: a purple mascot with two white eyes on an orange and violet square"
+          />
+          <figcaption><span class="fig-n">Figure 4.1</span> The icon is the mascot at its smallest: two eyes and a shape.</figcaption>
+        </figure>
+
+        <nav class="pager" aria-label="Chapters">
+          <a href="ladder"><span>Previous</span>03 · The ladder</a>
+          <a href="screens"><span>Next</span>05 · The screens</a>
+        </nav>
+
+        <p class="doc-foot">Space Grotesk is licensed under the SIL Open Font License 1.1.</p>
+      </main>
+    </div>
+  </body>
+</html>

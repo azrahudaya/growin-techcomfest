@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Process notes · how growin' was made</title>
+    <meta
+      name="description"
+      content="Six chapters and nineteen sections on how growin' was designed: one case study, 53 survey respondents, eight interviews, four states, thirty-eight screens, and the static page that holds it."
+    />
+    <meta name="theme-color" content="#fff8f3" />
+    <link rel="canonical" href="https://growin-techcomfest.pages.dev/docs/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="growin'" />
+    <meta property="og:title" content="Process notes · how growin&#x27; was made" />
+    <meta property="og:description" content="Six chapters and nineteen sections on how growin&#x27; was designed: one case study, 53 survey respondents, eight interviews, four states, thirty-eight screens, and the static page that holds it." />
+    <meta property="og:url" content="https://growin-techcomfest.pages.dev/docs/" />
+    <meta property="og:image" content="https://growin-techcomfest.pages.dev/assets/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Process notes · how growin&#x27; was made" />
+    <meta name="twitter:description" content="Six chapters and nineteen sections on how growin&#x27; was designed: one case study, 53 survey respondents, eight interviews, four states, thirty-eight screens, and the static page that holds it." />
+    <meta name="twitter:image" content="https://growin-techcomfest.pages.dev/assets/og.png" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="../assets/fonts/SpaceGrotesk.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="docs.css" />
+  </head>
+  <body>
+    <a class="doc-skip" href="#doc-main">Skip to content</a>
+
+    <header class="doc-top">
+      <a class="doc-home" href="../"
+        ><img src="../assets/brand/logo-ink.svg" alt="growin'" width="86" height="20"
+      /></a>
+      <span class="doc-top-sep" aria-hidden="true">/</span>
+      <span class="doc-top-sep">Process notes</span>
+      <a class="doc-top-cta" href="../">Back to the page</a>
+    </header>
+
+    <div class="doc-shell">
+      <nav class="doc-rail" aria-label="Chapters">
+        <p>Chapters</p>
+        <ol>
+          <li><a href="./" aria-current="page"><span class="n">00</span><span>Contents</span></a></li>
+          <li><a href="research"><span class="n">01</span><span>Research</span></a></li>
+          <li><a href="finding"><span class="n">02</span><span>The gap</span></a></li>
+          <li><a href="ladder"><span class="n">03</span><span>The ladder</span></a></li>
+          <li><a href="system"><span class="n">04</span><span>The system</span></a></li>
+          <li><a href="screens"><span class="n">05</span><span>The screens</span></a></li>
+          <li><a href="build"><span class="n">06</span><span>The build</span></a></li>
+        </ol>
+      </nav>
+
+      <main class="doc-main" id="doc-main">
+        <div class="doc-cover">
+          <span class="kicker">UI/UX concept · Techcomfest 2027</span>
+          <h1>How growin' was made.</h1>
+          <p class="doc-lead">
+            Process notes: six chapters, from one sentence in a brief to the page you came from.
+          </p>
+          <dl class="doc-meta">
+            <div><dt>Team</dt><dd>Azra Larping</dd></div>
+            <div><dt>Designers</dt><dd>Azra Hudaya, Livia Christiani</dd></div>
+            <div><dt>Institution</dt><dd>Universitas Gunadarma</dd></div>
+            <div><dt>Brief</dt><dd>Techcomfest 2027, UI/UX Design</dd></div>
+            <div><dt>Scope</dt><dd>6 chapters, 19 sections, 6 figures</dd></div>
+            <div><dt>Status</dt><dd>Concept. Not released, no real users.</dd></div>
+          </dl>
+        </div>
+
+        <h2 id="contents">Contents</h2>
+        <ol class="toc">
+        <li>
+          <a class="toc-ch" href="research">
+            <span class="toc-num">1</span>
+            <span class="toc-t">Research</span>
+            <span class="toc-dots" aria-hidden="true"></span>
+            <span class="toc-count">3 sections</span>
+          </a>
+          <ol class="toc-sub">
+            <li><a href="research#sec-1-1"><span>1.1</span> Fifty-three answers</a></li>
+            <li><a href="research#sec-1-2"><span>1.2</span> How we asked</a></li>
+            <li><a href="research#sec-1-3"><span>1.3</span> What came back</a></li>
+          </ol>
+        </li>
+        <li>
+          <a class="toc-ch" href="finding">
+            <span class="toc-num">2</span>
+            <span class="toc-t">The gap</span>
+            <span class="toc-dots" aria-hidden="true"></span>
+            <span class="toc-count">3 sections</span>
+          </a>
+          <ol class="toc-sub">
+            <li><a href="finding#sec-2-1"><span>2.1</span> Two camps, one hole</a></li>
+            <li><a href="finding#sec-2-2"><span>2.2</span> Confirm, don&#x27;t log</a></li>
+            <li><a href="finding#sec-2-3"><span>2.3</span> What iOS actually allows</a></li>
+          </ol>
+        </li>
+        <li>
+          <a class="toc-ch" href="ladder">
+            <span class="toc-num">3</span>
+            <span class="toc-t">The ladder</span>
+            <span class="toc-dots" aria-hidden="true"></span>
+            <span class="toc-count">2 sections</span>
+          </a>
+          <ol class="toc-sub">
+            <li><a href="ladder#sec-3-1"><span>3.1</span> Why steps, not a score</a></li>
+            <li><a href="ladder#sec-3-2"><span>3.2</span> Rules that came from the research</a></li>
+          </ol>
+        </li>
+        <li>
+          <a class="toc-ch" href="system">
+            <span class="toc-num">4</span>
+            <span class="toc-t">The system</span>
+            <span class="toc-dots" aria-hidden="true"></span>
+            <span class="toc-count">4 sections</span>
+          </a>
+          <ol class="toc-sub">
+            <li><a href="system#sec-4-1"><span>4.1</span> One typeface</a></li>
+            <li><a href="system#sec-4-2"><span>4.2</span> One accent</a></li>
+            <li><a href="system#sec-4-3"><span>4.3</span> Six mascots instead of a colour code</a></li>
+            <li><a href="system#sec-4-4"><span>4.4</span> The frame</a></li>
+          </ol>
+        </li>
+        <li>
+          <a class="toc-ch" href="screens">
+            <span class="toc-num">5</span>
+            <span class="toc-t">The screens</span>
+            <span class="toc-dots" aria-hidden="true"></span>
+            <span class="toc-count">3 sections</span>
+          </a>
+          <ol class="toc-sub">
+            <li><a href="screens#sec-5-1"><span>5.1</span> The flows</a></li>
+            <li><a href="screens#sec-5-2"><span>5.2</span> Wireframe, then one pass</a></li>
+            <li><a href="screens#sec-5-3"><span>5.3</span> Prototype</a></li>
+          </ol>
+        </li>
+        <li>
+          <a class="toc-ch" href="build">
+            <span class="toc-num">6</span>
+            <span class="toc-t">The build</span>
+            <span class="toc-dots" aria-hidden="true"></span>
+            <span class="toc-count">4 sections</span>
+          </a>
+          <ol class="toc-sub">
+            <li><a href="build#sec-6-1"><span>6.1</span> One idea in ten seconds</a></li>
+            <li><a href="build#sec-6-2"><span>6.2</span> The notification is markup, not a picture</a></li>
+            <li><a href="build#sec-6-3"><span>6.3</span> Weight</a></li>
+            <li><a href="build#sec-6-4"><span>6.4</span> What is still missing</a></li>
+          </ol>
+        </li>
+        </ol>
+
+        <h2 id="background">Background</h2>
+        <p>
+          The brief described a person called Rian: a packed schedule, meals skipped, water
+          forgotten, a stress he never noticed until it was already heavy. Two designers, one
+          competition deadline, and a rule that we could not invent research we had not done.
+        </p>
+        <p>
+          What follows is the order things actually happened in. Each chapter ends where the next
+          one starts.
+        </p>
+
+        <h2 id="timeline">Timeline</h2>
+        <ul class="timeline">
+          <li>
+            <time datetime="2026-11-26">26 November</time>
+            <span>Interview script finished. Four roles, two interviewers, one rule: no mention of the product until the concept test.</span>
+          </li>
+          <li>
+            <time datetime="2026-11-30">30 November</time>
+            <span>Survey closed at 53 respondents aged 18 to 35, collected over November.</span>
+          </li>
+          <li>
+            <time datetime="2026-12-01">1 December</time>
+            <span>High-fidelity pass done. Thirty-eight screens, one visual system.</span>
+          </li>
+          <li>
+            <time datetime="2026-12-02">2 December</time>
+            <span>This site built, from the same files. Static, no framework.</span>
+          </li>
+        </ul>
+
+        <p class="note">
+          <strong>What this is not.</strong> growin' is a UI/UX concept for Techcomfest 2027, not a
+          released app. Every screen shows simulated data. Nothing here claims real users, real
+          retention, or a test we did not run.
+        </p>
+
+        <nav class="pager" aria-label="Chapters">
+          <a href="research"><span>Start</span>1 · Research</a>
+        </nav>
+
+        <p class="doc-foot">Team Azra Larping, Universitas Gunadarma. Azra Hudaya and Livia Christiani.</p>
+      </main>
+    </div>
+  </body>
+</html>
