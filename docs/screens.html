@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The screens · how growin' was made</title>
+    <meta
+      name="description"
+      content="Six flows, thirty-eight exported screens, and the order they were drawn in: wireframes first, one visual pass second, prototype last."
+    />
+    <meta name="theme-color" content="#fff8f3" />
+    <link rel="canonical" href="https://growin-techcomfest.pages.dev/docs/screens" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="growin'" />
+    <meta property="og:title" content="The screens · how growin&#x27; was made" />
+    <meta property="og:description" content="Six flows, thirty-eight exported screens, and the order they were drawn in: wireframes first, one visual pass second, prototype last." />
+    <meta property="og:url" content="https://growin-techcomfest.pages.dev/docs/screens" />
+    <meta property="og:image" content="https://growin-techcomfest.pages.dev/assets/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="The screens · how growin&#x27; was made" />
+    <meta name="twitter:description" content="Six flows, thirty-eight exported screens, and the order they were drawn in: wireframes first, one visual pass second, prototype last." />
+    <meta name="twitter:image" content="https://growin-techcomfest.pages.dev/assets/og.png" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="../assets/fonts/SpaceGrotesk.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="docs.css" />
+  </head>
+  <body>
+    <a class="doc-skip" href="#doc-main">Skip to content</a>
+
+    <header class="doc-top">
+      <a class="doc-home" href="../"
+        ><img src="../assets/brand/logo-ink.svg" alt="growin'" width="86" height="20"
+      /></a>
+      <span class="doc-top-sep" aria-hidden="true">/</span>
+      <span class="doc-top-sep">Process notes</span>
+      <a class="doc-top-cta" href="../">Back to the page</a>
+    </header>
+
+    <div class="doc-shell">
+      <nav class="doc-rail" aria-label="Chapters">
+        <p>Chapters</p>
+        <ol>
+          <li><a href="./"><span class="n">00</span><span>Contents</span></a></li>
+          <li><a href="research"><span class="n">01</span><span>Research</span></a></li>
+          <li><a href="finding"><span class="n">02</span><span>The gap</span></a></li>
+          <li><a href="ladder"><span class="n">03</span><span>The ladder</span></a></li>
+          <li><a href="system"><span class="n">04</span><span>The system</span></a></li>
+          <li><a href="screens" aria-current="page"><span class="n">05</span><span>The screens</span></a></li>
+          <li><a href="build"><span class="n">06</span><span>The build</span></a></li>
+        </ol>
+      </nav>
+
+      <main class="doc-main" id="doc-main">
+        <span class="kicker">05 · The screens</span>
+        <h1>Thirty-eight screens, six flows.</h1>
+        <p class="doc-lead">
+          Wireframes first, one visual pass second, a moving prototype last. The order matters:
+          colour hides a broken flow.
+        </p>
+
+        <p>
+          Thirty-nine screens were drawn in Figma. Thirty-eight were exported for this site; one
+          stays in the file. They group into six flows, and every flow starts from something the
+          phone already knows.
+        </p>
+
+        <h2 id="sec-5-1"><span class="sec">5.1</span> The flows</h2>
+        <table class="doc-table">
+          <caption class="sr-only">The six flows and the screens that carry them</caption>
+          <thead>
+            <tr>
+              <th scope="col">Flow</th>
+              <th scope="col">What it answers</th>
+              <th scope="col">Screens</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>First run</td>
+              <td data-label="What it answers">What is this, and what will it read? One permission per data type, each refusable.</td>
+              <td data-label="Screens">02 to 06</td>
+            </tr>
+            <tr>
+              <td>Morning recap</td>
+              <td data-label="What it answers">The guess, with Looks right or Fix. Arrives as a notification or a widget.</td>
+              <td data-label="Screens">10, 11, 37, 38</td>
+            </tr>
+            <tr>
+              <td>Help Ladder</td>
+              <td data-label="What it answers">Four states, from a breathing minute to an edited summary for an expert.</td>
+              <td data-label="Screens">12 to 21</td>
+            </tr>
+            <tr>
+              <td>Energy</td>
+              <td data-label="What it answers">Peak, steady or low, the predicted dip, and a break that fits a free slot.</td>
+              <td data-label="Screens">23 to 26</td>
+            </tr>
+            <tr>
+              <td>Auto Plate</td>
+              <td data-label="What it answers">A receipt or a meal photo turned into items, with an estimate you can correct.</td>
+              <td data-label="Screens">27 to 30</td>
+            </tr>
+            <tr>
+              <td>Crew</td>
+              <td data-label="What it answers">Three to five people who see energy only, and a support button that needs no typing.</td>
+              <td data-label="Screens">31 to 34</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2 id="sec-5-2"><span class="sec">5.2</span> Wireframe, then one pass</h2>
+        <p>
+          The low-fidelity pass was boxes and labels, drawn to test whether the order of the
+          screens made sense without any of the visual decisions. The ladder was rebuilt twice
+          there, because in boxes it was obvious that level 3 asked for a decision before showing
+          a reason.
+        </p>
+        <p>
+          The visual pass came afterwards and was applied once, across everything. Every screen
+          uses the same card geometry, the same two weights, the same mascot family. Screens that
+          did not fit the system were redrawn rather than excepted.
+        </p>
+
+        <div class="fig-strip">
+          <img src="../assets/screens/12.webp" width="430" height="932" loading="lazy" alt="Check-in screen asking if today feels heavy" />
+          <img src="../assets/screens/14.webp" width="430" height="932" loading="lazy" alt="Calm Mode breathing screen" />
+          <img src="../assets/screens/23.webp" width="430" height="932" loading="lazy" alt="Energy forecast chart with an afternoon dip" />
+          <img src="../assets/screens/30.webp" width="430" height="932" loading="lazy" alt="Meal check with portion choices and an estimated calorie count" />
+          <img src="../assets/screens/33.webp" width="430" height="932" loading="lazy" alt="Support screen with prepared messages and a voice note" />
+          <img src="../assets/screens/38.webp" width="430" height="932" loading="lazy" alt="Home screen widgets" />
+        </div>
+        <p class="doc-foot" style="margin-top: 0; margin-bottom: 32px">
+          Level 1, Calm Mode, Energy, Auto Plate, Crew support, and the lock-screen version of the
+          same check-in.
+        </p>
+
+        <h2 id="sec-5-3"><span class="sec">5.3</span> Prototype</h2>
+        <p>
+          The Figma file is clickable from the first permission to the last support message. It is
+          the artefact the competition is judged on, and the page links to it in four places. Data
+          inside it is simulated, and it says so.
+        </p>
+        <p class="note">
+          <strong>What the screens do not show:</strong> a streak, a leaderboard, a score out of a
+          hundred, or a red badge for a missed day. Those were drawn, argued over, and removed.
+        </p>
+
+        <nav class="pager" aria-label="Chapters">
+          <a href="system"><span>Previous</span>04 · The system</a>
+          <a href="build"><span>Next</span>06 · The build</a>
+        </nav>
+
+        <p class="doc-foot">Thirty-nine screens in Figma, thirty-eight exported. Every screen shows simulated data.</p>
+      </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,1108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>growin' · catch the heavy days early</title>
+    <meta
+      name="description"
+      content="growin' reads sleep, steps and calendar, then asks one question instead of a diary. UI/UX concept for Techcomfest 2027."
+    />
+    <meta name="theme-color" content="#FFE6D6" />
+    <link rel="canonical" href="https://growin-techcomfest.pages.dev/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="growin' · catch the heavy days early" />
+    <meta
+      property="og:description"
+      content="A wellbeing app concept that reads sleep, steps and calendar, then asks one question instead of a daily log. UI/UX concept for Techcomfest 2027."
+    />
+    <meta property="og:image" content="assets/og.png" />
+    <meta property="og:url" content="https://growin-techcomfest.pages.dev/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="growin' · catch the heavy days early" />
+    <meta
+      name="twitter:description"
+      content="Reads sleep, steps and your calendar, then asks one question instead of one more diary."
+    />
+    <meta name="twitter:image" content="assets/og.png" />
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png" />
+    <link
+      rel="preload"
+      href="assets/fonts/SpaceGrotesk.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="css/style.css?v=111" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <script src="assets/vendor/gsap.min.js?v=111" defer></script>
+    <script src="js/config.js?v=111" defer></script>
+    <script src="js/main.js?v=111" defer></script>
+  </head>
+
+  <body>
+    <div class="preload" data-preload aria-hidden="true"><span class="preload-ring"></span></div>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="#top" aria-label="growin' home">
+          <img src="assets/brand/logo-color.svg" alt="growin'" width="128" height="30" />
+        </a>
+        <nav class="site-nav" aria-label="Sections">
+          <a href="#ladder">How it works</a>
+          <a href="#features">Features</a>
+          <a href="#privacy">Privacy</a>
+          <a href="#team">Team</a>
+        </nav>
+        <a
+          class="btn btn-primary header-cta"
+          data-link="prototype"
+          href="https://www.figma.com/proto/biaOSXgMB6pA4YmWYnlTRm/growin?node-id=16-7&amp;starting-point-node-id=16%3A7&amp;scaling=scale-down"
+          target="_blank"
+          rel="noopener"
+          ><span class="cta-long">Open the prototype</span
+          ><span class="cta-short">Prototype</span
+          ><span class="sr-only"> (opens in a new tab)</span></a
+        >
+      </div>
+    </header>
+
+    <main id="main">
+
+      <!-- Hero -->
+      <section id="top" class="hero" aria-labelledby="top-title">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <h1 id="top-title">Catch the heavy days early.</h1>
+            <p class="lead">Nothing to log. It reads sleep, steps and calendar, then asks one question.</p>
+            <div class="hero-actions">
+              <a
+                class="btn btn-primary"
+                data-link="prototype"
+                href="https://www.figma.com/proto/biaOSXgMB6pA4YmWYnlTRm/growin?node-id=16-7&amp;starting-point-node-id=16%3A7&amp;scaling=scale-down"
+                target="_blank"
+                rel="noopener"
+                ><svg class="btn-ico" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path fill="currentColor" d="M11 2Q12 10 20 11Q12 12 11 20Q10 12 2 11Q10 10 11 2Z"/><path fill="currentColor" d="M19 14.5Q19.4 17.6 22.5 18Q19.4 18.4 19 21.5Q18.6 18.4 15.5 18Q18.6 17.6 19 14.5Z"/></svg>Open
+                the prototype<span class="sr-only"> (opens in a new tab)</span></a
+              >
+              <a class="btn btn-quiet" href="#ladder">See how it works</a>
+            </div>
+            <p class="hero-status">
+              <img src="assets/brand/app-icon.svg" alt="" width="20" height="20" />
+              <span>UI/UX concept for Techcomfest 2027. Not released.</span>
+            </p>
+          </div>
+
+          <div class="hero-visual">
+            
+
+            <div class="device device-main">
+              <div class="device-screen">
+                <div class="ui ui-today">
+                  <div class="ui-status">
+                    <b>9:41</b>
+                    <span class="ui-island" aria-hidden="true"></span>
+                    <span class="ui-sys" aria-hidden="true"
+                      ><i class="ui-sig"></i><i class="ui-wifi"></i><i class="ui-batt"></i
+                    ></span>
+                  </div>
+
+                  <div class="ui-head">
+                    <span class="ui-date">Tuesday, 15 December</span>
+                    <img
+                      class="ui-avatar"
+                      src="assets/mascots/static/32-siap.svg"
+                      alt=""
+                      width="40"
+                      height="40"
+                    />
+                    <span class="ui-hello">Morning, Rian</span>
+                  </div>
+
+                  <div class="ui-sleep">
+                    <span class="ui-label">Last night you slept</span>
+                    <b class="ui-big">5h 10m</b>
+                    <span class="ui-chip">1h 40m less than usual</span>
+                    <img
+                      class="ui-sleeper"
+                      src="assets/mascots/static/05-tidur-nyenyak.svg"
+                      alt=""
+                      width="180"
+                      height="180"
+                    />
+                    <div class="ui-actions">
+                      <span class="ui-btn">Looks right<i class="ui-arrow" aria-hidden="true"></i></span>
+                      <span class="ui-fix">Fix</span>
+                    </div>
+                  </div>
+
+                  <div class="ui-stats">
+                    <div class="ui-stat">
+                      <span class="ui-ring" style="--c: #f0913f"
+                        ><svg class="ui-glyph" viewBox="0 0 24 24" aria-hidden="true">
+                          <path
+                            d="M9 6v12M9 11h.1M13 9v3M16.5 13.5v4"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2.6"
+                            stroke-linecap="round"
+                          /></svg
+                      ></span>
+                      <b>1,240</b>
+                      <span>of 6,000 steps</span>
+                    </div>
+                    <div class="ui-stat">
+                      <span class="ui-ring" style="--c: #4f9bf0"
+                        ><svg class="ui-glyph" viewBox="0 0 24 24" aria-hidden="true">
+                          <path
+                            d="M12 4c3.6 4.2 5.4 6.8 5.4 9.1a5.4 5.4 0 0 1-10.8 0C6.6 10.8 8.4 8.2 12 4Z"
+                            fill="currentColor"
+                          /></svg
+                        ><span class="ui-plus" aria-hidden="true">+</span></span
+                      >
+                      <b>3 of 8</b>
+                      <span>glasses</span>
+                    </div>
+                    <div class="ui-stat">
+                      <span class="ui-ring" style="--c: #7b61ff"
+                        ><svg class="ui-glyph" viewBox="0 0 24 24" aria-hidden="true">
+                          <path
+                            d="M13.2 3 6 13h4.6L10.4 21 18 10.6h-4.8L13.2 3Z"
+                            fill="currentColor"
+                          /></svg
+                      ></span>
+                      <b>Steady</b>
+                      <span>energy now</span>
+                    </div>
+                  </div>
+
+                  <div class="ui-walk">
+                    <span class="ui-time">15:30</span>
+                    <span class="ui-walktext"
+                      ><b>10 min walk</b><span>before your energy dips</span></span
+                    >
+                    <img
+                      class="ui-flame"
+                      src="assets/mascots/static/12-energi-turun.svg"
+                      alt=""
+                      width="44"
+                      height="44"
+                    />
+                  </div>
+
+                  <div class="ui-tabs" aria-hidden="true">
+                    <span class="is-on"
+                      ><img src="assets/icons/t-home.svg" alt="" width="18" height="18" /><i
+                        >Today</i
+                      ></span
+                    >
+                    <span
+                      ><img src="assets/icons/t-energy.svg" alt="" width="18" height="18" /><i
+                        >Energy</i
+                      ></span
+                    >
+                    <span
+                      ><img src="assets/icons/t-plate.svg" alt="" width="18" height="18" /><i
+                        >Plate</i
+                      ></span
+                    >
+                    <span
+                      ><img src="assets/icons/t-crew.svg" alt="" width="18" height="18" /><i
+                        >Crew</i
+                      ></span
+                    >
+                  </div>
+                  <span class="ui-home" aria-hidden="true"></span>
+                </div>
+                
+              </div>
+            </div>
+
+            <div class="notif" data-notif aria-hidden="true">
+            <div class="notif-card">
+            <div class="notif-top">
+            <img class="notif-icon" src="assets/brand/app-icon.svg" alt="" width="26" height="26" />
+            <span class="notif-app">growin'</span>
+            <span class="notif-time">now</span>
+            </div>
+            <p class="notif-msg">
+            <span class="m1"><b>Rough day?</b> Tap to answer.</span>
+            <span class="m2"><b>Okay.</b> One minute of calm.</span>
+            </p>
+            <div class="notif-actions">
+            <span class="notif-chip is-dark">Yes, a bit</span>
+            <span class="notif-chip is-light">I'm okay</span>
+            </div>
+            <span class="notif-bar"><i></i></span>
+            </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-mascots" aria-hidden="true">
+          <img class="hm hm-a" src="assets/mascots/static/05-tidur-nyenyak.svg" alt="" width="152" height="152" loading="lazy" />
+          <img class="hm hm-b" src="assets/mascots/static/22-penasaran.svg" alt="" width="58" height="58" loading="lazy" />
+          <img class="hm hm-c" src="assets/mascots/static/11-jalan-10-menit.svg" alt="" width="100" height="100" loading="lazy" />
+        </div>
+      </section>
+
+      <!-- Problem -->
+      <section id="problem" class="problem" aria-labelledby="problem-title">
+        <div class="wrap">
+          <h2 id="problem-title">Stress shows up late.</h2>
+          <p class="fine">Team survey, 53 respondents, November 2026.</p>
+          <div class="figures" data-stagger>
+            <div class="figure">
+              <b>68%</b>
+              <span>notice it only when it's heavy</span>
+            </div>
+            <div class="figure">
+              <b>74%</b>
+              <span>quit apps that ask daily</span>
+            </div>
+            <div class="figure">
+              <b>66%</b>
+              <span>don't know when to get help</span>
+            </div>
+          </div>
+          
+        </div>
+      </section>
+
+      <!-- Help Ladder -->
+      <section id="ladder" class="ladder" aria-labelledby="ladder-title">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="ladder-title">Help that matches the week.</h2>
+            <p class="lead">
+              Quiet most days. One small step when the week drifts.
+            </p>
+          </div>
+
+          <div class="ladder-grid">
+            <div class="ladder-rail" role="tablist" aria-label="Help Ladder levels">
+              <button
+                class="rung"
+                role="tab"
+                type="button"
+                id="ltab-0"
+                aria-controls="lpanel-0"
+                aria-selected="false"
+                tabindex="-1"
+              >
+                <span class="sr-only">Level 0,</span>
+                <span class="rung-num" aria-hidden="true">0</span>
+                <span class="rung-label"><span class="lg">Calm</span><span class="sm">Calm</span></span>
+              </button>
+              <button
+                class="rung"
+                role="tab"
+                type="button"
+                id="ltab-1"
+                aria-controls="lpanel-1"
+                aria-selected="true"
+                tabindex="0"
+              >
+                <span class="sr-only">Level 1,</span>
+                <span class="rung-num" aria-hidden="true">1</span>
+                <span class="rung-label"><span class="lg">Early signal</span><span class="sm">Signal</span></span>
+              </button>
+              <button
+                class="rung"
+                role="tab"
+                type="button"
+                id="ltab-2"
+                aria-controls="lpanel-2"
+                aria-selected="false"
+                tabindex="-1"
+              >
+                <span class="sr-only">Level 2,</span>
+                <span class="rung-num" aria-hidden="true">2</span>
+                <span class="rung-label"><span class="lg">Holding on</span><span class="sm">Holding</span></span>
+              </button>
+              <button
+                class="rung"
+                role="tab"
+                type="button"
+                id="ltab-3"
+                aria-controls="lpanel-3"
+                aria-selected="false"
+                tabindex="-1"
+              >
+                <span class="sr-only">Level 3,</span>
+                <span class="rung-num" aria-hidden="true">3</span>
+                <span class="rung-label"><span class="lg">Check-in</span><span class="sm">Check-in</span></span>
+              </button>
+            </div>
+
+            <div class="panels">
+              <div class="level" role="tabpanel" id="lpanel-0" aria-labelledby="ltab-0" tabindex="0">
+                <div class="panel-body">
+                  <div class="level-text">
+                    <p class="level-what">No streaks. No reminders.</p>
+                    <p class="level-trigger">Your days look usual.</p>
+                    <img
+                      class="level-mascot"
+                      src="assets/mascots/animated/34-sampai-besok.svg"
+                      alt=""
+                      width="96"
+                      height="88"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="level-phones">
+                    <div class="device">
+                      <div class="device-screen">
+                        <img
+                          src="assets/screens/10.webp"
+                          width="430"
+                          height="932"
+                          loading="lazy"
+                          decoding="async"
+                          alt="Today screen on a normal day"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="level is-active"
+                role="tabpanel"
+                id="lpanel-1"
+                aria-labelledby="ltab-1"
+                tabindex="0"
+              >
+                <div class="panel-body">
+                  <div class="level-text">
+                    <p class="level-what">
+                      One question: is today heavy?
+                    </p>
+                    <p class="level-trigger">Sleep, phone or calendar drifted two days.</p>
+                    <img
+                      class="level-mascot"
+                      src="assets/mascots/animated/16-hari-berat.svg"
+                      alt=""
+                      width="96"
+                      height="88"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="level-phones">
+                    <div class="device">
+                      <div class="device-screen">
+                        <img
+                          src="assets/screens/12.webp"
+                          width="430"
+                          height="932"
+                          loading="lazy"
+                          decoding="async"
+                          alt="Early signal card asking Is today feeling heavy, with Yes, a bit and I'm okay"
+                        />
+                      </div>
+                    </div>
+                    <div class="device device-low">
+                      <div class="device-screen">
+                        <img
+                          src="assets/screens/14.webp"
+                          width="430"
+                          height="932"
+                          loading="lazy"
+                          decoding="async"
+                          alt="Calm Mode breathing screen with a 1:24 timer left"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="level" role="tabpanel" id="lpanel-2" aria-labelledby="ltab-2" tabindex="0">
+                <div class="panel-body">
+                  <div class="level-text">
+                    <p class="level-what">
+                      A 7-day program. Crew can see you need a hand.
+                    </p>
+                    <p class="level-trigger">Signal was back this week.</p>
+                    <img
+                      class="level-mascot"
+                      src="assets/mascots/animated/02-tumbuh-pelan-pelan.svg"
+                      alt=""
+                      width="96"
+                      height="88"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="level-phones">
+                    <div class="device">
+                      <div class="device-screen">
+                        <img
+                          src="assets/screens/15.webp"
+                          width="430"
+                          height="932"
+                          loading="lazy"
+                          decoding="async"
+                          alt="Level 2 offer reading Heavy 3 days this week, with the 7-day Sleep Reset"
+                        />
+                      </div>
+                    </div>
+                    <div class="device device-low">
+                      <div class="device-screen">
+                        <img
+                          src="assets/screens/16.webp"
+                          width="430"
+                          height="932"
+                          loading="lazy"
+                          decoding="async"
+                          alt="Sleep Reset day 3 of 7 offering a 10-minute walk after lunch"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="level" role="tabpanel" id="lpanel-3" aria-labelledby="ltab-3" tabindex="0">
+                <div class="panel-body">
+                  <div class="level-text">
+                    <p class="level-what">
+                      A summary for an expert. You edit it first.
+                    </p>
+                    <p class="level-trigger">WHO-5 check scored 50 or below.</p>
+                    <img
+                      class="level-mascot"
+                      src="assets/mascots/animated/22-penasaran.svg"
+                      alt=""
+                      width="96"
+                      height="88"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="level-phones">
+                    <div class="device">
+                      <div class="device-screen">
+                        <img
+                          src="assets/screens/17.webp"
+                          width="430"
+                          height="932"
+                          loading="lazy"
+                          decoding="async"
+                          alt="Check-in result showing 32 of 100 and a suggestion to talk to an expert"
+                        />
+                      </div>
+                    </div>
+                    <div class="device device-low">
+                      <div class="device-screen">
+                        <img
+                          src="assets/screens/19.webp"
+                          width="430"
+                          height="932"
+                          loading="lazy"
+                          decoding="async"
+                          alt="Consent screen listing which parts of the summary to share with an expert"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="note">
+            growin' never diagnoses. WHO-5 is a screening questionnaire.
+          </p>
+        </div>
+      </section>
+
+      <!-- Features -->
+      <section id="features" class="features" aria-labelledby="features-title">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="features-title">The rest of the day.</h2>
+            <p class="lead">Nothing to type. It fills itself.</p>
+          </div>
+
+          <div class="feature-grid" data-stagger>
+            <div class="feature">
+              <div class="detail-card">
+                <div class="mini mini-energy">
+                  <div class="mini-head">
+                    <span class="mini-kicker">Right now</span>
+                    <span class="mini-state">Steady <span>dips around 16:00</span></span>
+                    <img
+                      class="mini-mascot"
+                      src="assets/mascots/static/32-siap.svg"
+                      alt=""
+                      width="48"
+                      height="48"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="mini-chart">
+                    <span class="mini-axis" aria-hidden="true"
+                      ><span>Peak</span><span>Steady</span><span>Low</span></span
+                    >
+                    <div class="mini-plot">
+                      <svg viewBox="0 0 300 120" preserveAspectRatio="none" aria-hidden="true">
+                        <rect class="dip" x="166" y="0" width="30" height="120" rx="4" />
+                        <path class="earlier" d="M2 84C22 70 34 44 52 46C70 48 82 30 100 32L112 36" />
+                        <path
+                          class="forecast"
+                          d="M112 36C130 26 150 42 166 58C174 66 178 74 184 72C198 66 208 54 224 50C244 44 268 54 292 50"
+                        />
+                        <circle class="head-dot" cx="112" cy="36" r="2.6" />
+                      </svg>
+                      <span class="mini-times" aria-hidden="true"
+                        ><span>07</span><span>10</span><span>13</span><span>16</span
+                        ><span>19</span><span>22</span></span
+                      >
+                    </div>
+                  </div>
+                  <div class="mini-legend">
+                    <span><i></i>earlier</span>
+                    <span><i class="is-forecast"></i>forecast</span>
+                    <span class="is-ai">Spotted by AI on your phone</span>
+                  </div>
+                </div>
+              </div>
+              <h3>Energy Forecast</h3>
+              <p>Books a 10-minute walk before the dip. Peak, Steady or Low. Never a score.</p>
+            </div>
+
+            <div class="feature">
+              <div class="detail-card">
+                <div class="mini mini-plate">
+                  <div class="mini-platecard">
+                    <span class="mini-aibadge"
+                      ><svg viewBox="0 0 24 24" aria-hidden="true"><path
+                          d="M11 2Q12 10 20 11Q12 12 11 20Q10 12 2 11Q10 10 11 2Z" /></svg
+                      >AI guess</span
+                    >
+                    <img
+                      class="mini-food"
+                      src="assets/illustrations/toast.svg"
+                      alt=""
+                      width="120"
+                      height="120"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="mini-chips">
+                    <span class="mini-chip is-dark">Bread × 2</span>
+                    <span class="mini-chip is-dark">Fried egg</span>
+                    <span class="mini-chip is-light">+ Add</span>
+                  </div>
+                  <span class="mini-portlabel">Portion</span>
+                  <div class="mini-chips">
+                    <span class="mini-chip is-light">Small</span>
+                    <span class="mini-chip is-dark">Normal</span>
+                    <span class="mini-chip is-light">Large</span>
+                  </div>
+                </div>
+              </div>
+              <h3>Auto Plate</h3>
+              <p>Snap a receipt. It reads the dishes.</p>
+            </div>
+
+            <div class="feature">
+              <div class="detail-card">
+                <div class="mini mini-crew">
+                  <p class="mini-cap">They see your energy level only.</p>
+                  <div class="mini-list">
+                    <div class="mini-person">
+                      <span class="mini-avatar" style="background: #ffe3e0"
+                        ><img src="assets/mascots/static/16-hari-berat.svg" alt="" width="28" height="28" loading="lazy"
+                      /></span>
+                      <span class="mini-who"><b>Dina</b><span>low for 3 days</span></span>
+                      <button class="mini-btn" type="button" tabindex="-1" aria-hidden="true"
+                        ><span class="lbl is-rest">Support</span
+                        ><span class="lbl is-cheer">Cheered</span></button
+                      >
+                    </div>
+                    <div class="mini-person">
+                      <span class="mini-avatar" style="background: #e2eefc"
+                        ><img src="assets/mascots/static/dasar-pebble.svg" alt="" width="28" height="28" loading="lazy"
+                      /></span>
+                      <span class="mini-who"><b>Bayu</b><span>steady</span></span>
+                    </div>
+                    <div class="mini-person">
+                      <span class="mini-avatar" style="background: #fff0d6"
+                        ><img src="assets/mascots/static/31-tos.svg" alt="" width="28" height="28" loading="lazy"
+                      /></span>
+                      <span class="mini-who"><b>Sari</b><span>high today</span></span>
+                    </div>
+                  </div>
+                  <div class="mini-week">
+                    <span>This week</span>
+                    <b
+                      >You cheered <span class="nums"
+                        ><i class="num is-rest">4</i><i class="num is-cheer">5</i></span
+                      ></b
+                    >
+                  </div>
+                </div>
+              </div>
+              <h3>Crew</h3>
+              <p>Only 3 to 5 people see your energy.</p>
+            </div>
+
+            <div class="feature">
+              <div class="detail-card">
+                <div class="mini mini-signals">
+                  <p class="mini-cap">Compared with your own last 14 days.</p>
+                  <div class="mini-card">
+                    <div class="sig-row">
+                      <b>Sleep</b><span>usual 6 h 50 m</span>
+                      <span class="sig-bars"
+                        ><i class="sig-bar is-now is-low" style="--w: 56%"></i
+                        ><i class="sig-bar is-usual" style="--w: 78%"></i
+                      ></span>
+                      <em class="sig-val">last night 4 h 55 m</em>
+                    </div>
+                    <div class="sig-row">
+                      <b>Phone after midnight</b><span>usual 10 min</span>
+                      <span class="sig-bars"
+                        ><i class="sig-bar is-now is-over" style="--w: 92%"></i
+                        ><i class="sig-bar is-usual" style="--w: 14%"></i
+                      ></span>
+                      <em class="sig-val">75 min</em>
+                    </div>
+                    <div class="sig-row">
+                      <b>Meetings this week</b><span>usual 4</span>
+                      <span class="sig-bars"
+                        ><i class="sig-bar is-now is-over" style="--w: 100%"></i
+                        ><i class="sig-bar is-usual" style="--w: 46%"></i
+                      ></span>
+                      <em class="sig-val">9</em>
+                    </div>
+                    <p class="sig-ai">Spotted by AI on your phone</p>
+                  </div>
+                </div>
+              </div>
+              <h3>Why am I seeing this?</h3>
+              <p>Every nudge shows its numbers.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Privacy -->
+      <section id="privacy" class="privacy" aria-labelledby="privacy-title">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="privacy-title">Reads little. Never more.</h2>
+          </div>
+
+          <div class="privacy-grid">
+            <div class="priv-art">
+              <div class="pp">
+                <div class="pp-scr">
+                  <div class="pp-top">
+                    <span class="pp-day">Today</span>
+                  </div>
+                  <ul class="pp-rows">
+                    <li><span>Sleep</span><b>5h 10m</b></li>
+                    <li><span>Steps</span><b>3,204</b></li>
+                    <li><span>Screen time</span><b>1h 12m</b></li>
+                  </ul>
+                  <div class="pp-bar">
+                    <span class="pp-hold">Nothing to type</span>
+                    <span class="pp-send"><img src="assets/icons/i-lock.svg" alt="" width="12" height="12" /></span>
+                  </div>
+                  <p class="pp-foot">It logs itself.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="facts">
+              <div class="fact-col">
+                <h3>
+                  <img src="assets/illustrations/phone.svg" alt="" width="30" height="30" loading="lazy" />Reads,
+                  with permission
+                </h3>
+                <ul>
+                  <li>Sleep and steps</li>
+                  <li>Meetings and free time</li>
+                  <li>How long you use your phone</li>
+                  <li>Receipts you share</li>
+                </ul>
+              </div>
+              <div class="fact-col never">
+                <h3>
+                  <img src="assets/illustrations/phoneoff.svg" alt="" width="30" height="30" loading="lazy" />Never
+                  reads
+                </h3>
+                <ul>
+                  <li>Messages or chats</li>
+                  <li>App or website content</li>
+                  <li>Your email inbox</li>
+                  <li>Your contacts</li>
+                </ul>
+              </div>
+              <div class="privacy-lines">
+                <p>On your phone. Delete any time.</p>
+                <p class="limits">Not a diagnosis, not a therapist.</p>
+              </div>
+              <p class="crisis">In a crisis: call Healing119, 119 extension 8.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mascots -->
+      <section id="mascots" class="mascots" aria-labelledby="mascots-title">
+        <div class="wrap">
+          <h2 id="mascots-title">Six companions.</h2>
+          <div class="mascot-row" data-stagger>
+            <button type="button" class="mascot" aria-pressed="false">
+              <img
+                src="assets/mascots/static/dasar-seed.svg"
+                data-swap="assets/mascots/animated/32-siap.svg"
+                alt=""
+                width="120"
+                height="103"
+                loading="lazy"
+              />
+              <b>Seed</b>
+            </button>
+            <button type="button" class="mascot" aria-pressed="false">
+              <img
+                src="assets/mascots/static/dasar-pebble.svg"
+                data-swap="assets/mascots/animated/03-minum-air.svg"
+                alt=""
+                width="120"
+                height="103"
+                loading="lazy"
+              />
+              <b>Pebble</b>
+            </button>
+            <button type="button" class="mascot" aria-pressed="false">
+              <img
+                src="assets/mascots/static/dasar-peak.svg"
+                data-swap="assets/mascots/animated/11-jalan-10-menit.svg"
+                alt=""
+                width="120"
+                height="103"
+                loading="lazy"
+              />
+              <b>Peak</b>
+            </button>
+            <button type="button" class="mascot" aria-pressed="false">
+              <img
+                src="assets/mascots/static/dasar-mochi.svg"
+                data-swap="assets/mascots/animated/17-calm-mode.svg"
+                alt=""
+                width="120"
+                height="103"
+                loading="lazy"
+              />
+              <b>Mochi</b>
+            </button>
+            <button type="button" class="mascot" aria-pressed="false">
+              <img
+                src="assets/mascots/static/dasar-dome.svg"
+                data-swap="assets/mascots/animated/33-ups-terlewat.svg"
+                alt=""
+                width="120"
+                height="103"
+                loading="lazy"
+              />
+              <b>Dome</b>
+            </button>
+            <button type="button" class="mascot" aria-pressed="false">
+              <img
+                src="assets/mascots/static/dasar-spark.svg"
+                data-swap="assets/mascots/animated/21-sedang-menghitung.svg"
+                alt=""
+                width="120"
+                height="103"
+                loading="lazy"
+              />
+              <b>Spark</b>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Screen wall -->
+      <section id="screens" class="screens" aria-labelledby="screens-title">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="screens-title">Every screen.</h2>
+            <p class="lead">38 of the 39 screens, drawn in Figma.</p>
+          </div>
+        </div>
+        <div class="wrap">
+          <div class="rail" data-rail>
+          <div class="rail-track" role="img" aria-label="Wall of the 38 prototype screens, from Welcome to the lock screen and home widgets">
+            <div class="rail-set">
+              <img src="assets/screens/thumbs/01.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/02.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/03.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/04.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/05.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/06.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/07.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/08.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/09.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/10.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/11.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/12.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/13.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/14.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/15.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/16.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/17.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/18.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/19.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/20.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/21.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/22.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/23.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/24.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/25.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/26.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/27.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/28.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/29.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/30.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/31.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/32.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/33.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/34.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/35.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/36.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/37.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/38.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+            </div>
+            <div class="rail-set" aria-hidden="true">
+              <img src="assets/screens/thumbs/01.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/02.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/03.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/04.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/05.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/06.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/07.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/08.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/09.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/10.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/11.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/12.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/13.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/14.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/15.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/16.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/17.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/18.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/19.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/20.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/21.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/22.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/23.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/24.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/25.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/26.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/27.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/28.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/29.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/30.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/31.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/32.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/33.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/34.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/35.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/36.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/37.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+              <img src="assets/screens/thumbs/38.webp" alt="" width="150" height="325" loading="lazy" decoding="async" />
+            </div>
+          </div>
+        </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="faq" aria-labelledby="faq-title">
+        <div class="wrap faq-grid">
+          <div class="faq-head">
+            <h2 id="faq-title">Questions</h2>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary>Is growin' a diagnosis tool?</summary>
+              <p>
+                No. WHO-5 only suggests that talking to someone may help.
+              </p>
+            </details>
+            <details>
+              <summary>Does it read my messages?</summary>
+              <p>
+                No. Only how long you use your phone, if you allow it.
+              </p>
+            </details>
+            <details>
+              <summary>Who sees my data?</summary>
+              <p>
+                You. Crew sees your energy. An expert sees a summary you approve.
+              </p>
+            </details>
+            <details>
+              <summary>What if I'm in crisis right now?</summary>
+              <p>growin' is not an emergency service. Call Healing119, 119 extension 8, or 112.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA -->
+      <section id="try" class="try" aria-labelledby="try-title">
+        <div class="wrap">
+          <div class="try-panel">
+          <div class="try-copy">
+            <h2 id="try-title">Try it yourself.</h2>
+            <p>Every flow is in the Figma prototype.</p>
+            <div class="try-actions">
+              <a
+                class="btn btn-primary"
+                data-link="prototype"
+                href="https://www.figma.com/proto/biaOSXgMB6pA4YmWYnlTRm/growin?node-id=16-7&amp;starting-point-node-id=16%3A7&amp;scaling=scale-down"
+                target="_blank"
+                rel="noopener"
+                >Open the prototype<span class="sr-only"> (opens in a new tab)</span></a
+              >
+              <p class="try-fine">No account needed.</p>
+            </div>
+          </div>
+          <img
+            class="try-mascot"
+            src="assets/mascots/animated/31-tos.svg"
+            alt=""
+            width="160"
+            height="147"
+            loading="lazy"
+          />
+        </div>
+        </div>
+      </section>
+
+      <!-- Team -->
+      <section id="team" class="team" aria-labelledby="team-title">
+        <div class="wrap team-grid">
+          <div class="section-head">
+            <h2 id="team-title">Made by Azra and Livia.</h2>
+            <p class="lead">Team Azra Larping, Universitas Gunadarma, for Techcomfest 2027.</p>
+          </div>
+
+          <ul class="people" data-stagger>
+            <li class="person">
+              <span class="person-photo">
+                <span class="person-initials" aria-hidden="true">AH</span>
+              </span>
+              <span class="person-id">
+                <span class="person-name">Azra Hudaya</span>
+                <span class="person-role">Universitas Gunadarma</span>
+              </span>
+            </li>
+            <li class="person">
+              <span class="person-photo">
+                <span class="person-initials" aria-hidden="true">LC</span>
+              </span>
+              <span class="person-id">
+                <span class="person-name">Livia Christiani</span>
+                <span class="person-role">Universitas Gunadarma</span>
+              </span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+
+    
+
+</main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div class="footer-top">
+          <img src="assets/brand/logo-ink.svg" alt="growin'" width="102" height="24" />
+          <nav class="footer-nav" aria-label="Footer">
+            <a href="#ladder">How it works</a>
+            <a href="#features">Features</a>
+            <a href="#privacy">Privacy</a>
+            <a href="#team">Team</a>
+            <a href="docs/">Process</a>
+          </nav>
+        </div>
+
+        <p class="footer-crisis">
+          Not an emergency service. In a crisis in Indonesia, call Healing119 at 119 extension 8.
+        </p>
+
+        <p class="footer-fine">
+          Screens show simulated data. Typeface: Space Grotesk, <a href="assets/fonts/OFL.txt">SIL Open Font License 1.1</a>.
+        </p>
+      </div>
+    </footer>
+
+
+    <!-- Floating, appears once the hero is behind you -->
+    <a class="to-top" href="#top" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+        <path
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          d="M12 19V5m-7 7 7-7 7 7"
+        /></svg>
+    </a>
+
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is growin' a diagnosis tool?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. WHO-5 only suggests that talking to someone may help."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it read my messages?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Only how long you use your phone, if you allow it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who sees my data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You. Crew sees your energy. An expert sees a summary you approve."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if I'm in crisis right now?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "growin' is not an emergency service. Call Healing119, 119 extension 8, or 112."
+      }
+    }
+  ]
+}</script>
+  </body>
+</html>

@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The ladder · how growin' was made</title>
+    <meta
+      name="description"
+      content="The Help Ladder: four states, what triggers each one, what growin' offers, and the rules that keep it from turning into a diagnosis."
+    />
+    <meta name="theme-color" content="#fff8f3" />
+    <link rel="canonical" href="https://growin-techcomfest.pages.dev/docs/ladder" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="growin'" />
+    <meta property="og:title" content="The ladder · how growin&#x27; was made" />
+    <meta property="og:description" content="The Help Ladder: four states, what triggers each one, what growin&#x27; offers, and the rules that keep it from turning into a diagnosis." />
+    <meta property="og:url" content="https://growin-techcomfest.pages.dev/docs/ladder" />
+    <meta property="og:image" content="https://growin-techcomfest.pages.dev/assets/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="The ladder · how growin&#x27; was made" />
+    <meta name="twitter:description" content="The Help Ladder: four states, what triggers each one, what growin&#x27; offers, and the rules that keep it from turning into a diagnosis." />
+    <meta name="twitter:image" content="https://growin-techcomfest.pages.dev/assets/og.png" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="../assets/fonts/SpaceGrotesk.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="docs.css" />
+  </head>
+  <body>
+    <a class="doc-skip" href="#doc-main">Skip to content</a>
+
+    <header class="doc-top">
+      <a class="doc-home" href="../"
+        ><img src="../assets/brand/logo-ink.svg" alt="growin'" width="86" height="20"
+      /></a>
+      <span class="doc-top-sep" aria-hidden="true">/</span>
+      <span class="doc-top-sep">Process notes</span>
+      <a class="doc-top-cta" href="../">Back to the page</a>
+    </header>
+
+    <div class="doc-shell">
+      <nav class="doc-rail" aria-label="Chapters">
+        <p>Chapters</p>
+        <ol>
+          <li><a href="./"><span class="n">00</span><span>Contents</span></a></li>
+          <li><a href="research"><span class="n">01</span><span>Research</span></a></li>
+          <li><a href="finding"><span class="n">02</span><span>The gap</span></a></li>
+          <li><a href="ladder" aria-current="page"><span class="n">03</span><span>The ladder</span></a></li>
+          <li><a href="system"><span class="n">04</span><span>The system</span></a></li>
+          <li><a href="screens"><span class="n">05</span><span>The screens</span></a></li>
+          <li><a href="build"><span class="n">06</span><span>The build</span></a></li>
+        </ol>
+      </nav>
+
+      <main class="doc-main" id="doc-main">
+        <span class="kicker">03 · The ladder</span>
+        <h1>Help that goes up, and back down.</h1>
+        <p class="doc-lead">
+          Four states, one trigger each, and a way out of every one. The ladder is the whole
+          product in one object.
+        </p>
+
+        <p>
+          A single alarm is cruel. It is either on, telling you something is wrong, or off,
+          telling you nothing. Most weeks are neither. The ladder replaced the alarm with four
+          positions, each with its own trigger, so the amount of help can match the amount of
+          trouble.
+        </p>
+
+        <table class="doc-table">
+          <caption class="sr-only">The four Help Ladder levels, their triggers and their actions</caption>
+          <thead>
+            <tr>
+              <th scope="col">Level</th>
+              <th scope="col">Trigger</th>
+              <th scope="col">What happens</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>0 · Calm</td>
+              <td data-label="Trigger">Your days look like your usual days</td>
+              <td data-label="What happens">Nothing. No streak, no reminder, no badge.</td>
+            </tr>
+            <tr>
+              <td>1 · Early signal</td>
+              <td data-label="Trigger">Sleep, phone use or calendar drifts from your own 14-day baseline for a day or two</td>
+              <td data-label="What happens">One question, two answers, and a one-minute breathing screen if you want it.</td>
+            </tr>
+            <tr>
+              <td>2 · Holding on</td>
+              <td data-label="Trigger">The signal comes back inside the same week</td>
+              <td data-label="What happens">A seven-day self-help program, and the option to let your Crew know.</td>
+            </tr>
+            <tr>
+              <td>3 · Check-in</td>
+              <td data-label="Trigger">A WHO-5 wellbeing check scores 50 or below</td>
+              <td data-label="What happens">A suggestion to talk to an expert, with a summary you read and edit first.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2 id="sec-3-1"><span class="sec">3.1</span> Why steps, not a score</h2>
+        <p>
+          A number out of a hundred invites two bad habits: watching it, and arguing with it. A
+          level invites one good one: knowing what to do next. Level 2 has a different action from
+          level 1, which is the point. If the only output is a number, the only response is worry.
+        </p>
+        <p>
+          The ladder also moves down. When the signal clears, level 2 becomes level 1, then 0, and
+          the app goes quiet again. Nothing accumulates. There is no streak to lose.
+        </p>
+
+        <h2 id="sec-3-2"><span class="sec">3.2</span> Rules that came from the research</h2>
+        <ul>
+          <li>
+            <strong>Never a diagnosis.</strong> The WHO-5 is a screening questionnaire. Level 3
+            says that talking to someone may help, not that anything is wrong with you.
+          </li>
+          <li>
+            <strong>Nudges wait.</strong> If the calendar shows a meeting, the check-in moves to
+            the next free slot. Being interrupted during a review is how an app gets deleted.
+          </li>
+          <li>
+            <strong>The Crew sees energy.</strong> Low, steady or high. Never sleep, meals, scores
+            or what you told an expert.
+          </li>
+          <li>
+            <strong>Every level is refusable.</strong> The question can be dismissed, the program
+            can be skipped, the summary can be thrown away. A ladder you cannot step off is a
+            slide.
+          </li>
+        </ul>
+
+        <div class="fig-row">
+          <figure class="fig">
+            <img
+              src="../assets/screens/12.webp"
+              width="430"
+              height="932"
+              loading="lazy"
+              alt="Level one check-in screen asking Is today feeling heavy with two answers"
+            />
+            <figcaption><span class="fig-n">Figure 3.1</span> Level 1. One question, two answers, one link explaining the trigger.</figcaption>
+          </figure>
+          <figure class="fig">
+            <img
+              src="../assets/screens/14.webp"
+              width="430"
+              height="932"
+              loading="lazy"
+              alt="Calm Mode breathing screen with a slow circle and a timer counting down from one minute"
+            />
+            <figcaption><span class="fig-n">Figure 3.2</span> Calm Mode. Sixty seconds, then back to the day.</figcaption>
+          </figure>
+        </div>
+
+        <p class="note">
+          <strong>The hardest part to design was level 0.</strong> Screens want to fill themselves
+          with something. An empty today view, with no streak and no prompt, looked broken in
+          every early sketch. It is the correct answer, so it stayed.
+        </p>
+
+        <nav class="pager" aria-label="Chapters">
+          <a href="finding"><span>Previous</span>02 · The gap</a>
+          <a href="system"><span>Next</span>04 · The system</a>
+        </nav>
+
+        <p class="doc-foot">WHO-5 is a screening questionnaire, not a diagnosis. growin' is not a medical device.</p>
+      </main>
+    </div>
+  </body>
+</html>

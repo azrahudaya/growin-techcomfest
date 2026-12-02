@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://growin-techcomfest.pages.dev/sitemap.xml

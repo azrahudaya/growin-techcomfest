@@ -1,0 +1,41 @@
+file	nama	momen	karakter
+01-halo	Halo	Layar sambutan	seed
+02-tumbuh-pelan-pelan	Tumbuh pelan-pelan	Progres mingguan naik	seed
+03-minum-air	Minum air	Pengingat air	pebble
+04-botol-penuh	Botol penuh	Target air tercapai	mochi
+05-tidur-nyenyak	Tidur nyenyak	Rencana tidur malam	pebble
+06-menguap	Menguap	Jam tidur mendekat	seed
+07-baca-sebelum-tidur	Baca sebelum tidur	Ganti layar HP dengan buku	pebble
+08-hp-disimpan	HP disimpan	Mode malam	dome
+09-latihan	Latihan	Latihan adaptif	peak
+10-peregangan	Peregangan	Jeda sebelum energi turun	peak
+11-jalan-10-menit	Jalan 10 menit	Saran gerak ringan	peak
+12-energi-turun	Energi turun	Prakiraan energi rendah	peak
+13-makan	Makan	Piring dan target kalori	mochi
+14-baca-struk	Baca struk	AI membaca struk	mochi
+15-ngopi-dulu	Ngopi dulu	Kafein dari struk	mochi
+16-hari-berat	Hari berat	Sinyal Dini	dome
+17-calm-mode	Calm Mode	Latihan napas	mochi
+18-tarik-napas	Tarik napas	Satu menit tenang	spark
+19-musik-relaksasi	Musik relaksasi	Calm Mode dengan audio	spark
+20-dengar-musik	Dengar musik	Waktu santai malam	peak
+21-sedang-menghitung	Sedang menghitung	AI bekerja di HP	spark
+22-penasaran	Penasaran	Kenapa saya melihat ini?	seed
+23-data-dari-hp	Data dari HP	Izin data kesehatan	spark
+24-eh-tunggu	Eh, tunggu	Data tidak biasa	pebble
+25-target-tercapai	Target tercapai	Ringkasan mingguan	seed
+26-seminggu-konsisten	Seminggu konsisten	Pencapaian 7 hari	pebble
+27-rekor-tidur	Rekor tidur	Tidur terpanjang minggu ini	spark
+28-bangun-segar	Bangun segar	Tidur cukup semalam	peak
+29-kru-menyemangati	Kru menyemangati	Dukungan sosial	dome
+30-dapat-reaksi	Dapat reaksi	Kru mengirim semangat	pebble
+31-tos	Tos!	Progres dibagikan ke kru	mochi
+32-siap	Siap!	Konfirmasi rekap pagi	seed
+33-ups-terlewat	Ups, terlewat	Lupa check-in, tidak apa-apa	dome
+34-sampai-besok	Sampai besok	Tutup hari	dome
+dasar-seed	Pose dasar seed	Pose netral untuk komponen	seed
+dasar-pebble	Pose dasar pebble	Pose netral untuk komponen	pebble
+dasar-peak	Pose dasar peak	Pose netral untuk komponen	peak
+dasar-mochi	Pose dasar mochi	Pose netral untuk komponen	mochi
+dasar-dome	Pose dasar dome	Pose netral untuk komponen	dome
+dasar-spark	Pose dasar spark	Pose netral untuk komponen	spark
