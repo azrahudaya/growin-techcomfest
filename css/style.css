@@ -1868,6 +1868,16 @@ section {
 }
 
 
+.person-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+}
+
+/* The initials sit under the photo, so they only show if the file is missing. */
 .person-initials {
   font-size: 22px;
   font-weight: 700;
